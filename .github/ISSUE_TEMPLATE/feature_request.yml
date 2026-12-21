@@ -27,12 +27,10 @@ body:
       description: Add any other context or screenshots about the feature request here.
   - type: checkboxes
     attributes:
-      label:  Before submitting 
+      label: Before submitting
       description: |
-        Please ensure your idea fulfills all of the following requirements.
+        Please read the [feature request guidelines](https://capawesome.io/docs/contributing/feature-requests/) first.
       options:
-      - label: I have read and followed the [feature request guidelines](https://capawesome.io/contributing/feature-requests/).
-        required: true
-      - label: I have attached links to possibly related issues and discussions.
+      - label: I have searched the existing issues and discussions.
         required: true
 
